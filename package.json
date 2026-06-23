@@ -1,0 +1,15 @@
+{
+  "name": "ejercicio-promedio",
+  "version": "1.0.0",
+  "description": "Ejercicio: cálculo de promedio de notas y estado de aprobación",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
